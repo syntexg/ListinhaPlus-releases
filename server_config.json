@@ -1,5 +1,5 @@
 {
-  "SYNC_API_URL": "https://157.151.29.166/app-api/v1/",
+  "SYNC_API_URL": "https://sync.listinhaplus.com.br/app-api/v1/",
   "SERVER_BLACK_URL": "http://primelux.shop:80",
   "SERVER_GOLD_URL": "http://onez1.site:80",
   "SERVER_DIAMOND_URL": "http://radiodiamomd.com:80",
