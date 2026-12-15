@@ -1,6 +1,6 @@
 {
   "SYNC_API_URL": "https://sync.listinhaplus.com.br/app-api/v1/",
-  "SERVER_BLACK_URL": "https://primelux.shop", 
+  "SERVER_BLACK_URL": "http://primelux.shop:80", 
   "SERVER_GOLD_URL": "http://onez1.site:80",
   "SERVER_DIAMOND_URL": "http://aprimelux.shop:80",
   "SERVER_DARK_URL": "http://nuvembr.site:80",
